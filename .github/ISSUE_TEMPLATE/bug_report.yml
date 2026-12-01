@@ -11,14 +11,14 @@ body:
     attributes:
       label: Add-on version
       description: ZAP → Manage Add-ons → Disclosure Contact Lookup
-      placeholder: "1.0.0"
+      placeholder: "1.1.0"
     validations:
       required: true
   - type: input
     id: zap-version
     attributes:
       label: ZAP version + OS + JDK
-      placeholder: "ZAP 2.16.0, macOS 14, Temurin 17"
+      placeholder: "ZAP 2.17.0, macOS 15, Temurin 17"
     validations:
       required: true
   - type: input

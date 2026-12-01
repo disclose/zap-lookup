@@ -3,6 +3,14 @@
 All notable changes to the Disclosure Contact Lookup ZAP add-on are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.1.0] - 2026-08-13
+
+### Changed
+
+- Contacts are grouped by the party that receives the report, in the order lookup.disclose.io returns them.
+- Requests identify the add-on to the service.
+- When the service is busy or rate-limited, the add-on says so and when to retry.
+
 ## [1.0.1] - 2026-07-08
 
 ### Changed
@@ -11,7 +19,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Replaced the JDK's `java.net.http.HttpClient` with ZAP's own `HttpSender`/`HttpMessage`
   API, so outbound lookup requests respect ZAP's configured proxy, session, and
   connection-timeout settings instead of bypassing them.
-- Target ZAP version bumped to 2.17.0 (was 2.16.0), per marketplace reviewer feedback.
+- Now targets ZAP 2.17.0 (was 2.16.0).
 
 ## [1.0.0] - 2026-07-06
 

@@ -25,7 +25,7 @@ Right-click a request, choose **"Find disclosure contact"**, and the add-on reso
 
 This is the open-source-proxy sibling of the disclose.io [Burp Suite](https://github.com/disclose/burp-lookup) and Caido extensions.
 
-> **Status: alpha (first release).** CI-built and verified to load cleanly in ZAP 2.17.0: the extension initializes with no errors, and it's headless- and EDT-safe. Please report any load or UX issues.
+> **Status: alpha.** Targets ZAP 2.17.0. Please report any load or UX issues.
 
 ---
 
@@ -58,7 +58,7 @@ The `.zap` add-on file is written under `build/` (CI globs for it and uploads it
 
 ## Install in ZAP
 
-1. Build the `.zap` (above), or download it from the latest [GitHub Actions build](../../actions).
+1. Download `zap-lookup-alpha-1.1.0.zap` from the [latest release](https://github.com/disclose/zap-lookup/releases/latest), or build it (above).
 2. In ZAP: **File → Load Add-on File…** and select the built `.zap`, OR drop the `.zap` into ZAP's `plugin` directory and restart.
 3. Right-click any request to use it.
 
