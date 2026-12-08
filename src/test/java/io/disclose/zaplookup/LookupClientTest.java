@@ -14,9 +14,9 @@ class LookupClientTest {
     @Test
     void exactRequestIdentifiesTheClientAndSendsOnlyTheHost() throws Exception {
         HttpMessage message = LookupClient.buildRequest(new Gson(), "github.com");
-        assertEquals("zap-lookup/1.1.1 (+https://github.com/disclose/zap-lookup)",
+        assertEquals("zap-lookup/1.1.2 (+https://github.com/disclose/zap-lookup)",
                 message.getRequestHeader().getHeader("User-Agent"));
-        assertEquals("zap-lookup/1.1.1", message.getRequestHeader().getHeader("X-Lookup-Client"));
+        assertEquals("zap-lookup/1.1.2", message.getRequestHeader().getHeader("X-Lookup-Client"));
         assertEquals(null, message.getRequestHeader().getHeader("Authorization"));
         JsonObject body = new Gson().fromJson(message.getRequestBody().toString(), JsonObject.class);
         assertEquals(1, body.size());
