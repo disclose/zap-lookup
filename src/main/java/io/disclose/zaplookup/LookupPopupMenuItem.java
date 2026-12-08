@@ -135,7 +135,7 @@ public class LookupPopupMenuItem extends PopupMenuItemHttpMessageContainer {
     private static void appendContact(StringBuilder sb, LookupResult.Contact c) {
         sb.append("  • ").append(c.type());
         if (!c.value().isBlank()) {
-            sb.append(" — ").append(c.value());
+            sb.append(": ").append(c.value());
         }
         String badge = c.verified()
                 ? "verified"
