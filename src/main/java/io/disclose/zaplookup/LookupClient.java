@@ -31,7 +31,7 @@ public class LookupClient {
 
     private static final String ENDPOINT = "https://lookup.disclose.io/api/lookup";
     private static final long CACHE_TTL_MILLIS = 5 * 60 * 1000L; // 5 minutes
-    private static final String CLIENT_ID = "zap-lookup/1.1.1";
+    private static final String CLIENT_ID = "zap-lookup/1.1.2";
     // A first-time (uncached) lookup for a large organization takes 30 to 40s
     // server-side, so the response deadline must sit comfortably above that.
     static final int RESPONSE_TIMEOUT_MILLIS = 60_000;
