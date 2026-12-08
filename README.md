@@ -58,7 +58,7 @@ The `.zap` add-on file is written under `build/` (CI globs for it and uploads it
 
 ## Install in ZAP
 
-1. Download `zap-lookup-alpha-1.1.0.zap` from the [latest release](https://github.com/disclose/zap-lookup/releases/latest), or build it (above).
+1. Download `zap-lookup-alpha-1.1.1.zap` from the [latest release](https://github.com/disclose/zap-lookup/releases/latest), or build it (above).
 2. In ZAP: **File → Load Add-on File…** and select the built `.zap`, OR drop the `.zap` into ZAP's `plugin` directory and restart.
 3. Right-click any request to use it.
 
